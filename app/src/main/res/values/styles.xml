@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.QRShow" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+</resources>
