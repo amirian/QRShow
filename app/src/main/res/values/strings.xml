@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">QRShow</string>
+    <string name="hint_input_text">Enter text or share with the app...</string>
+    <string name="btn_generate">Generate QR Code</string>
+    <string name="placeholder_qr">QR Code will appear here</string>
+    <string name="desc_qr_code">QR Code</string>
+    <string name="msg_enter_text">Please enter some text</string>
+    <string name="footer_text">This project is a part of the cross-platform &lt;a href=\"https://www.linkedin.com/pulse/%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%DA%A9-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DB%8C%DA%A9-%D8%B7%D8%B1%D9%81%D9%87-mohammad-mahdi-amirian-omqke/\"&gt;(One-Way Sharing)&lt;/a&gt; solution.</string>
 </resources>
